@@ -1,0 +1,24 @@
+# 所有敏感目录（物理删除后，再屏蔽防止重建）
+agents/main/sessions/
+credentials/
+identity/
+media/
+memory/cache/
+workspace/
+logs/
+cron/
+devices/
+
+# 所有敏感文件
+*.token
+*.secret
+*.jsonl.deleted.*
+*.deleted.*
+.env
+.env.local
+exec-approvals.json
+update-check.json
+node.json
+*.log
+*.tmp
+*.lock
